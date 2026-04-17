@@ -5,23 +5,36 @@ CLI-приложение для анализа метрик видео на YouT
 ## Установка
 
 1. Клонировать репозиторий:
+
+```bash
 git clone <https://github.com/Mu1asame7/clickbait_analysis.git>
 cd название-репозитория
+```
 
 2. Установить зависимости:
+
+```bash
 pip install -r requirements.txt
+```
 
 ## Использование
 
+```bash
 python -m app.main --files <файлы.csv> --report clickbait
+```
 
 Параметры:
+
+```bash
 --files — пути к CSV-файлам (можно указать несколько)
 --report — название отчёта (clickbait)
+```
 
 ## Пример
 
+```bash
 python -m app.main --files data/stats1.csv data/stats2.csv --report clickbait
+```
 
 ## Пример вывода
 
